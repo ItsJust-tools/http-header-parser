@@ -35,6 +35,6 @@
     "@types/react": "^19.3.3",
     "react": "^19",
     "tsup": "^9",
-    "typescript": "^6"
+    "typescript": "^7"
   }
 }
