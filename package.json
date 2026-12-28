@@ -70,7 +70,7 @@
     "prettier": "^3.9.1",
     "tailwindcss": "^4",
     "tsup": "^9.0.0",
-    "typescript": "^6",
+    "typescript": "^7",
     "vitest": "^4.1.11"
   },
   "optionalDependencies": {
